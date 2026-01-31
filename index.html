@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Chat App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+</head>
+
+<body>
+
+  <!-- LOGIN SCREEN -->
+  <div id="loginBox">
+    <h2>Lets Go</h2>
+    <input id="username" placeholder="Enter username" />
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <br>
+    <button id="signupBtn">Sign Up</button>
+  </div>
+
+  <!-- CHAT SCREEN -->
+<div id="chatApp" style="display:none;">
+
+  <header class="header">|💬 YOChat</header>
+<br>
+<br>
+  <!-- USER LIST -->
+  <div id="userList"></div>
+
+  <!-- CHAT AREA -->
+  <div id="chat" style="display:none;"></div>
+<div id="typingIndicator" style="padding: 5px; font-style: italic;"></div>
+  <div id="inputBox" style="display:none;">
+    <input id="msgInput" placeholder="Type a message..." />
+    <button id="sendBtn">➤</button>
+  </div>
+
+</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
